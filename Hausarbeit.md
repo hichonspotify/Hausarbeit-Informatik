@@ -8,6 +8,7 @@
 
 ## Die entwicklung der Transistoren
 
+## Die entwicklung der Integrierten Schaltkeise
 ## Zusammenfassung
 
 ## Literatur

@@ -6,11 +6,11 @@
 
 Heute gilt Konrad Zuse als der Erfinder des Computers
 
-## Die Enticklung der Röhren-Computer
+## Die Entwicklung der Röhren-Computer
 
-## Die entwicklung der Transistoren
+## Die Entwicklung der Transistoren
 
-## Die entwicklung der Integrierten Schaltkeise
+## Die Entwicklung der Integrierten Schaltkeise
 ## Zusammenfassung
 
 ## Literatur

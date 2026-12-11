@@ -9,6 +9,9 @@
 ## Die entwicklung der Transistoren
 
 ## Die entwicklung der Integrierten Schaltkeise
+
+## Die Zeit der mobilen Endgeräte
+
 ## Zusammenfassung
 
 ## Literatur
